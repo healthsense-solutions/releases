@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "beta",
-  "tag_name": "app-v1.15.0-beta.357+11500357",
-  "version_name": "1.15.0-beta.357",
-  "version_code": 11500357,
-  "apk_url": "https://github.com/healthsense-solutions/releases/releases/download/app-v1.15.0-beta.357%2B11500357/JeevDristi-1.15.0-beta.357-release.apk",
-  "sha256": "15066c863efcdfff0e8aad10a5e769b465479d167930638f053a58e60a81028b",
-  "published_at": "2026-12-10T06:35:08Z",
-  "release_notes": "Beta JeevDristi Android build from `healthsense-solutions/jeevdristi@9c25c67d55343e858f964b147e20980e6f986da9`.\n\nArchitecture: `arm64-v8a` only (other Android ABIs are unsupported)\n\nThis is an early-access build signed with the production update key so beta-channel users can install it over an existing release.\n"
+  "tag_name": "app-v1.16.0-beta.358+11600358",
+  "version_name": "1.16.0-beta.358",
+  "version_code": 11600358,
+  "apk_url": "https://github.com/healthsense-solutions/releases/releases/download/app-v1.16.0-beta.358%2B11600358/JeevDristi-1.16.0-beta.358-release.apk",
+  "sha256": "55f74481cc0afb8a168d4a583ed216efbb502bd1b8a07838288173c07b9421d3",
+  "published_at": "2026-12-10T07:54:38Z",
+  "release_notes": "Beta JeevDristi Android build from `healthsense-solutions/jeevdristi@feb7846af1fc94fb8f14f943ecd8e1a3fbe84e22`.\n\nArchitecture: `arm64-v8a` only (other Android ABIs are unsupported)\n\nThis is an early-access build signed with the production update key so beta-channel users can install it over an existing release.\n"
 }
