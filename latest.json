@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "channel": "stable",
-  "tag_name": "app-v1.15.0+11500999",
-  "version_name": "1.15.0",
-  "version_code": 11500999,
-  "apk_url": "https://github.com/healthsense-solutions/releases/releases/download/app-v1.15.0%2B11500999/JeevDristi-1.15.0-release.apk",
-  "sha256": "9ffb58ec466fff65a0a87acc08abda9ee87389127c4cdfe4340296fbeaa4188c",
-  "published_at": "2026-12-10T06:46:53Z",
-  "release_notes": "Stable JeevDristi Android release built from `healthsense-solutions/jeevdristi@9c25c67d55343e858f964b147e20980e6f986da9` (`v1.15.0`).\n\nAndroid version code: `11500999`\nArchitecture: `arm64-v8a` only (other Android ABIs are unsupported)\n"
+  "tag_name": "app-v1.16.0+11600999",
+  "version_name": "1.16.0",
+  "version_code": 11600999,
+  "apk_url": "https://github.com/healthsense-solutions/releases/releases/download/app-v1.16.0%2B11600999/JeevDristi-1.16.0-release.apk",
+  "sha256": "00bdab499a8583d217319cac1705fa74474e1a212c89befa63fc14003020fdca",
+  "published_at": "2026-12-10T08:00:03Z",
+  "release_notes": "Stable JeevDristi Android release built from `healthsense-solutions/jeevdristi@feb7846af1fc94fb8f14f943ecd8e1a3fbe84e22` (`v1.16.0`).\n\nAndroid version code: `11600999`\nArchitecture: `arm64-v8a` only (other Android ABIs are unsupported)\n"
 }
